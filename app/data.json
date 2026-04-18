@@ -1,0 +1,357 @@
+{
+  "concept": {
+    "companyName": "EvoStore",
+    "tagline": "Jouw premium technologie partner in Nepal",
+    "sector": "Premium Consumer Electronics Retail",
+    "colors": {
+      "primary": "#0b72eb",
+      "secondary": "#0a5bb8",
+      "accent": "#0b72eb",
+      "background": "#FAFBFC",
+      "text": "#1A1D23"
+    },
+    "styleOverrides": {},
+    "contact": {
+      "phone": "+977 1 5339035",
+      "email": "info@evostore.com.np",
+      "address": "1 Durbar Mall, 2nd Floor. Opposite to Durbar Marg Police Station. Kathmandu, Postal Code 44600"
+    },
+    "socialMedia": {
+      "facebook": "EvoStore Nepal",
+      "instagram": "@evostorenepal",
+      "linkedin": "EvoStore Nepal",
+      "youtube": "EvoStore Tech"
+    },
+    "heroTitle": "Premium Tech, Authentieke Kwaliteit",
+    "heroSubtitle": "Ontdek de nieuwste Apple, Marshall, JBL en Belkin producten in het hart van Kathmandu. Wij brengen wereldklasse technologie naar Nepal.",
+    "heroBadge": "Officiële dealer",
+    "heroButtonText": "Ontdek collectie",
+    "uspCards": [
+      {
+        "icon": "Shield",
+        "title": "100% Authentiek",
+        "description": "Alle producten komen direct van officiële merken met volledige garantie en certificering."
+      },
+      {
+        "icon": "Award",
+        "title": "Premium Service",
+        "description": "Persoonlijk advies van onze tech-experts om het perfecte product voor jou te vinden."
+      },
+      {
+        "icon": "Zap",
+        "title": "Snelle Levering",
+        "description": "Directe beschikbaarheid vanuit onze Kathmandu showroom met same-day pickup service."
+      }
+    ],
+    "about": {
+      "title": "Nepal's vertrouwde tech specialist",
+      "text": "EvoStore is Nepal's premier destination voor authentic premium consumer electronics. Gelegen in het hart van Kathmandu bieden wij een zorgvuldig geselecteerde collectie van 's werelds meest geliefde tech merken.\n\nOnze passie voor technologie en toewijding aan klanttevredenheid heeft ons de vertrouwde keuze gemaakt voor tech-liefhebbers in heel Nepal. Van de nieuwste iPhone tot premium Marshall speakers - bij ons vind je alleen het beste.",
+      "yearsExperience": "8",
+      "checklistItems": [
+        "Officiële dealer van Apple, Marshall, JBL & Belkin",
+        "Volledige garantie en after-sales support",
+        "Expert advies en persoonlijke service"
+      ]
+    },
+    "partners": [
+      "Apple",
+      "Marshall",
+      "JBL",
+      "Belkin",
+      "Durbar Mall",
+      "Nepal Electronics",
+      "Tech Hub Kathmandu"
+    ],
+    "uniqueFeatures": {
+      "sectionTitle": "Waarom kiezen voor EvoStore?",
+      "sectionText": "Als Nepal's meest vertrouwde premium tech retailer onderscheiden wij ons door authentieke producten, uitstekende service en diepgaande productkennis.",
+      "items": [
+        {
+          "icon": "CheckCircle",
+          "title": "Authentiek Gegarandeerd",
+          "description": "Directe import van officiële distributeurs met volledige garantiebewijzen en certificaten."
+        },
+        {
+          "icon": "Users",
+          "title": "Expert Team",
+          "description": "Onze tech-specialisten kennen elk product tot in detail en helpen je de juiste keuze maken."
+        },
+        {
+          "icon": "Settings",
+          "title": "Complete Setup Service",
+          "description": "Van uitpakken tot configureren - wij zorgen dat je nieuwe tech perfect werkt."
+        },
+        {
+          "icon": "Heart",
+          "title": "After-Sales Care",
+          "description": "Langdurige ondersteuning, updates en service voor optimale gebruikservaring."
+        }
+      ]
+    },
+    "services": [
+      {
+        "name": "iPhone & iPad Verkoop",
+        "description": "Complete collectie van de nieuwste Apple devices direct geïmporteerd met officiële garantie. Van iPhone 15 Pro Max tot iPad Air - altijd de nieuwste modellen beschikbaar. Inclusief data-overdracht en eerste setup.",
+        "imagePrompt": "Modern Apple store display with latest iPhone 15 Pro models, iPad Air, and MacBooks arranged elegantly on white premium display tables, bright LED lighting, minimalist design, professional retail photography, shallow depth of field"
+      },
+      {
+        "name": "Marshall Audio Systemen",
+        "description": "Iconische Marshall speakers en hoofdtelefoons die legendarische sound leveren. Van draagbare Acton speakers tot professionele Monitor hoofdtelefoons. Persoonlijk advies voor de perfecte audio-ervaring voor jouw lifestyle.",
+        "imagePrompt": "Premium Marshall speaker collection including Acton, Stanmore, and Woburn models in black and white finishes, displayed on wooden shelves in an upscale audio store, warm ambient lighting, vintage rock aesthetic mixed with modern retail"
+      },
+      {
+        "name": "JBL Sound Solutions",
+        "description": "Draagbare Bluetooth speakers, premium hoofdtelefoons en professionele audio-equipment van JBL. Perfect voor muziekliefhebbers, fitness enthusiasten en professionals. Waterproof modellen voor outdoor avonturen ook beschikbaar.",
+        "imagePrompt": "Colorful JBL speaker collection featuring Charge, Flip, and Xtreme models in various vibrant colors, arranged dynamically with lifestyle accessories, modern tech store interior, energetic lighting, professional product photography"
+      },
+      {
+        "name": "Belkin Accessoires & Opladers",
+        "description": "Essentiële tech accessoires van Belkin inclusief draadloze opladers, USB-C hubs, kabelmanagement en premium cases. MagSafe compatibele opladers en de nieuwste BoostCharge technologie voor supersnelle oplaadtijden.",
+        "imagePrompt": "Clean organized display of Belkin accessories including wireless chargers, USB-C hubs, MagSafe chargers, and premium phone cases on modern white display stands, tech store environment, bright professional lighting"
+      },
+      {
+        "name": "Tech Setup & Configuratie",
+        "description": "Professionele installatie en configuratie van al je nieuwe tech. Data-overdracht tussen devices, iCloud setup, app installatie en persoonlijke voorkeuren instellen. Je nieuwe tech klaar voor gebruik zonder stress.",
+        "imagePrompt": "Tech expert in modern store helping customer with iPhone setup and data transfer, multiple devices connected on clean desk surface, professional consultation environment, natural lighting, customer service focused"
+      },
+      {
+        "name": "Garantie & Reparatie Service",
+        "description": "Volledige garantieservice voor alle verkochte producten plus snelle reparaties door gecertificeerde technici. Screen replacement, batterij service en software troubleshooting. Altijd met originele onderdelen en professionele werkmanship.",
+        "imagePrompt": "Clean modern repair workshop with specialist working on iPhone repair, professional tools and equipment, original parts inventory shelves, bright technical lighting, precision work environment, quality focused atmosphere"
+      }
+    ],
+    "steps": [
+      {
+        "icon": "Globe",
+        "title": "Ontdek & Vergelijk",
+        "description": "Browse onze premium collectie online of bezoek onze showroom in Durbar Mall. Vergelijk specificaties en krijg expert advies over welk product het beste bij jouw behoeften past."
+      },
+      {
+        "icon": "Handshake",
+        "title": "Persoonlijke Consultatie",
+        "description": "Onze tech-experts geven je een persoonlijke demo en beantwoorden al je vragen. Test de producten uitgebreid zodat je een weloverwogen keuze kunt maken."
+      },
+      {
+        "icon": "CheckCircle",
+        "title": "Veilige Aankoop",
+        "description": "Koop met vertrouwen met officiële garantie, authenticiteitscertificaat en verschillende betaalopties. Ontvang je aankoopbewijs en garantiebewijzen direct."
+      },
+      {
+        "icon": "Settings",
+        "title": "Setup & Support",
+        "description": "Wij configureren je nieuwe tech volledig en zorgen voor een vlotte data-overdracht. Krijg uitleg over alle functies plus onze doorlopende after-sales ondersteuning."
+      }
+    ],
+    "stepsTitle": "Jouw tech journey bij EvoStore",
+    "stepsText": "Van eerste kennismaking tot langdurige ondersteuning - wij begeleiden je door het hele proces voor de beste tech-ervaring.",
+    "projects": [
+      {
+        "name": "Luxury Hotel Audio Upgrade",
+        "date": "December 2024",
+        "location": "Kathmandu",
+        "imagePrompt": "Elegant hotel lobby with premium Marshall Woburn speakers integrated into sophisticated interior design, guests relaxing in modern seating area, ambient lighting, luxury hospitality environment"
+      },
+      {
+        "name": "Corporate Office Tech Setup",
+        "date": "November 2024",
+        "location": "Lalitpur",
+        "imagePrompt": "Modern corporate office conference room equipped with Apple devices, JBL professional speakers, and Belkin connectivity hubs, business meeting in progress, clean contemporary design"
+      },
+      {
+        "name": "Fitness Center Sound System",
+        "date": "Oktober 2024",
+        "location": "Pokhara",
+        "imagePrompt": "Modern gym interior with JBL professional sound system mounted on walls, people exercising with wireless headphones, energetic atmosphere, fitness equipment, dynamic lighting"
+      },
+      {
+        "name": "Restaurant Ambient Audio",
+        "date": "September 2024",
+        "location": "Kathmandu",
+        "imagePrompt": "Upscale restaurant dining area with discreetly integrated Marshall speakers providing ambient music, elegant table settings, warm atmospheric lighting, fine dining environment"
+      },
+      {
+        "name": "Home Theater Installation",
+        "date": "Augustus 2024",
+        "location": "Bhaktapur",
+        "imagePrompt": "Luxury home theater room with premium JBL surround sound system, Apple TV setup, comfortable seating, professional installation, cinematic atmosphere, modern home interior"
+      },
+      {
+        "name": "Retail Store Audio Design",
+        "date": "Juli 2024",
+        "location": "Kathmandu",
+        "imagePrompt": "Modern retail boutique with strategically placed Marshall and JBL speakers creating perfect shopping ambiance, customers browsing, contemporary store design, professional retail lighting"
+      }
+    ],
+    "blogPosts": [
+      {
+        "title": "iPhone 15 Pro Max: Waarom dit de beste investering is",
+        "excerpt": "De nieuwe iPhone 15 Pro Max brengt revolutionaire features zoals de titanium behuizing en A17 Pro chip. Ontdek waarom tech-experts deze als de beste iPhone ooit bestempelen.",
+        "imagePrompt": "Close-up professional product photography of iPhone 15 Pro Max in titanium finish, showing camera system detail, premium lighting highlighting design elements, tech review style photography"
+      },
+      {
+        "title": "Marshall vs JBL: Welke speaker past bij jou?",
+        "excerpt": "Beide merken leveren fantastische audio-ervaring maar met verschillende karakteristieken. Wij vergelijken de populairste modellen om je de perfecte keuze te helpen maken.",
+        "imagePrompt": "Side by side comparison setup of Marshall Acton and JBL Charge speakers on modern desk surface, technical review environment, professional photography with even lighting, audio comparison theme"
+      },
+      {
+        "title": "Essential Belkin Accessoires voor je Apple Ecosystem",
+        "excerpt": "Van MagSafe opladers tot USB-C hubs - deze Belkin accessoires maken je Apple devices nog krachtiger. Onze top 5 must-have accessoires voor 2024.",
+        "imagePrompt": "Organized flat lay of essential Belkin accessories including MagSafe chargers, USB-C hubs, and cables arranged around an iPhone and MacBook, clean white background, product showcase photography"
+      }
+    ],
+    "testimonials": [
+      {
+        "name": "Rajesh Sharma",
+        "company": "Tech Entrepreneur",
+        "quote": "EvoStore heeft me geholpen de perfecte iPhone 15 Pro te vinden voor mijn business. Hun expertise en service zijn ongeëvenaard in Kathmandu. Echt een premium ervaring van begin tot eind.",
+        "rating": 5
+      },
+      {
+        "name": "Sita Patel",
+        "company": "Marketing Manager",
+        "quote": "De Marshall speaker die ik hier kocht heeft mijn hele muziekervaring getransformeerd. Het team gaf geweldig advies en de after-sales service is uitstekend. Zeker een aanrader!",
+        "rating": 5
+      },
+      {
+        "name": "Mohan Thapa",
+        "company": "Architect",
+        "quote": "Voor mijn kantoor had ik betrouwbare tech nodig en EvoStore leverde perfect. Van iPad Pro tot JBL speakers - alles werkt feilloos. Hun technische kennis is indrukwekkend.",
+        "rating": 5
+      },
+      {
+        "name": "Priya Gurung",
+        "company": "Content Creator",
+        "quote": "Als content creator heb ik de beste audio en video kwaliteit nodig. EvoStore's selectie aan premium products en hun persoonlijke service maken het verschil. Zeer professioneel!",
+        "rating": 5
+      },
+      {
+        "name": "Arjun Rai",
+        "company": "Hotel Manager",
+        "quote": "Voor onze hotel upgrade koos ik EvoStore voor hun authentieke producten en betrouwbare service. Het resultaat overtrof onze verwachtingen. Onze gasten zijn zeer tevreden over de audio-ervaring.",
+        "rating": 5
+      }
+    ],
+    "ctaTitle": "Klaar voor premium tech?",
+    "ctaText": "Bezoek onze showroom in Durbar Mall of neem contact op voor expert advies over de beste tech voor jouw behoeften.",
+    "ctaButtonText": "Plan bezoek",
+    "footerTagline": "Nepal's vertrouwde premium tech partner",
+    "footerLinks": [
+      {
+        "label": "Privacy Policy",
+        "href": "#"
+      },
+      {
+        "label": "Terms of Service",
+        "href": "#"
+      },
+      {
+        "label": "Garantievoorwaarden",
+        "href": "#"
+      },
+      {
+        "label": "Return Policy",
+        "href": "#"
+      }
+    ],
+    "companyInfo": {
+      "kvk": "",
+      "btw": "VAT: 123456789",
+      "iban": "",
+      "whatsappNumber": "+977 98XXXXXXXX"
+    },
+    "seoTitle": "EvoStore Nepal - Premium Apple, Marshall, JBL & Belkin Products",
+    "seoDescription": "Nepal's trusted premium tech retailer in Kathmandu. Authentic Apple, Marshall, JBL and Belkin products with expert service and full warranty.",
+    "pages": [
+      {
+        "name": "Home",
+        "slug": "/"
+      },
+      {
+        "name": "Diensten",
+        "slug": "/diensten"
+      },
+      {
+        "name": "Projecten",
+        "slug": "/projecten"
+      },
+      {
+        "name": "Over ons",
+        "slug": "/over-ons"
+      },
+      {
+        "name": "Contact",
+        "slug": "/contact"
+      }
+    ],
+    "diensten": {
+      "heroTitle": "Onze Premium Tech Diensten",
+      "heroText": "Van de nieuwste Apple devices tot premium audio-oplossingen - ontdek onze complete range aan authentieke tech producten en services.",
+      "sectionTitle": "Complete tech-oplossingen voor elke behoefte",
+      "sectionText": "Als Nepal's meest vertrouwde premium tech retailer bieden wij niet alleen de beste producten, maar ook uitgebreide diensten om je optimaal te ondersteunen.",
+      "uspTitle": "Onze belofte aan jou",
+      "uspText": "Bij EvoStore staat kwaliteit centraal. Alle producten zijn 100% authentiek geïmporteerd van officiële distributeurs. Onze tech-experts hebben jarenlange ervaring en passion voor technologie, wat zich vertaalt in het beste advies en de meest betrouwbare service in Nepal.\n\nVan het eerste contact tot jaren na je aankoop - wij staan altijd voor je klaar met persoonlijke ondersteuning en technische expertise.",
+      "uspChecklist": [
+        "Authentieke producten",
+        "Expert advies",
+        "Langdurige ondersteuning"
+      ]
+    },
+    "projecten": {
+      "heroTitle": "Onze Tech Projecten",
+      "heroText": "Bekijk hoe wij bedrijven en particulieren in heel Nepal helpen met premium tech-oplossingen die echt impact maken.",
+      "gridTitle": "Succesverhalen uit Nepal",
+      "gridText": "Van kleine setup projecten tot complete audio-installaties - elk project krijgt onze volledige aandacht en expertise."
+    },
+    "overOns": {
+      "heroTitle": "Over EvoStore Nepal",
+      "heroText": "Leer ons team kennen en ontdek hoe onze passie voor technologie Nepal's tech-landschap heeft veranderd.",
+      "storyTitle": "Ons verhaal begon met een missie",
+      "storyText": "EvoStore werd opgericht vanuit de wens om authentieke premium technologie toegankelijk te maken in Nepal. We zagen dat tech-liefhebbers in Kathmandu en omgeving vaak teleurgesteld werden door namaakproducten of onbetrouwbare service.\n\nOnze founders, allen tech-enthousiastelingen met internationale ervaring, besloten dit te veranderen. Door directe partnerships met merken zoals Apple, Marshall, JBL en Belkin te creëren, brachten we voor het eerst 100% authentieke premium tech naar Nepal.\n\nVandaag de dag zijn we trots op ons team van gecertificeerde tech-experts, onze prachtige showroom in Durbar Mall, en vooral op de duizenden tevreden klanten die ons vertrouwen. Onze missie blijft onveranderd: de beste tech-ervaring leveren die Nepal te bieden heeft."
+    },
+    "contactPage": {
+      "heroTitle": "Neem Contact Op",
+      "heroText": "Vragen over producten, of wil je een afspraak maken voor een persoonlijke demo? Ons expert team staat voor je klaar.",
+      "detailsTitle": "Bezoek onze premium showroom",
+      "detailsText": "Ervaar alle producten hands-on in onze moderne showroom in het hart van Kathmandu. Geen verplichtingen - kom gewoon langs voor een kijkje en expert advies.",
+      "faqTitle": "Veelgestelde vragen",
+      "faqText": "Vind snel antwoorden op de meest gestelde vragen over onze producten, garanties en services.",
+      "faq": [
+        {
+          "question": "Zijn alle producten 100% authentiek en origineel?",
+          "answer": "Ja, absoluut. Alle onze producten worden direct geïmporteerd van officiële distributeurs en komen met volledige authenticiteitscertificaten en originele garantiebewijzen. We werken nooit met namaak of grijze import."
+        },
+        {
+          "question": "Welke garantie krijg ik op mijn aankoop?",
+          "answer": "Alle producten komen met officiële internationale garantie plus onze eigen service garantie. Apple producten hebben 1 jaar internationale garantie, audio producten variëren van 1-2 jaar afhankelijk van het merk. Alle details krijg je bij aankoop."
+        },
+        {
+          "question": "Kunnen jullie mijn oude device inruilen?",
+          "answer": "Ja, we bieden trade-in services voor Apple devices in goede staat. Onze experts beoordelen je oude device en geven je een eerlijke inruilwaarde die je direct kunt gebruiken voor je nieuwe aankoop."
+        },
+        {
+          "question": "Leveren jullie ook buiten Kathmandu?",
+          "answer": "Momenteel richten we ons op de Kathmandu vallei voor directe service, maar we kunnen specifieke arrangements maken voor klanten elders in Nepal. Neem contact op om de mogelijkheden te bespreken."
+        },
+        {
+          "question": "Kan ik een product reserveren voordat ik kom kijken?",
+          "answer": "Zeker! Bel ons of stuur een bericht en we reserveren het gewenste product voor je. Je hebt 24 uur om langs te komen voor een persoonlijke demo en eventuele aankoop zonder verplichtingen."
+        }
+      ]
+    },
+    "imagePrompts": {
+      "hero": "Modern premium electronics store interior in Nepal with latest Apple iPhones, Marshall speakers, JBL audio devices displayed on elegant white display tables, bright LED lighting, customers browsing in upscale retail environment, contemporary design with tech product focus, professional commercial photography",
+      "about": "Professional tech expert in modern electronics store helping customer with premium smartphone selection, clean store interior with Apple and audio products displayed on shelves, natural lighting, customer consultation focused, trustworthy service atmosphere",
+      "uniqueBg": "Dark elegant tech store interior with premium electronics glowing under sophisticated LED lighting, Marshall speakers and Apple devices creating dramatic silhouettes, luxury retail atmosphere, deep shadows with product highlights, cinematic commercial photography",
+      "stepsBg": "Modern Kathmandu electronics store showroom with customers experiencing various tech products, natural daylight streaming through windows, contemporary interior design, people testing iPhones and audio equipment, engaging retail environment",
+      "ctaBg": "Premium electronics store consultation area with tech expert demonstrating latest iPhone to interested customers, warm professional lighting, modern furniture, trust-building customer service scene, high-end retail environment in Nepal",
+      "dienstenHero": "Comprehensive display of premium tech services including iPhone setup, speaker installation, and device configuration on modern service desk, organized tools and equipment, professional technical environment, bright clean lighting",
+      "dienstenUsp": "Modern tech service workshop with certified technicians working on Apple devices and audio equipment, professional repair stations, original parts inventory, quality-focused work environment, technical precision atmosphere",
+      "projectenHero": "Collage style image showing various completed tech installations including hotel audio systems, office setups, and home theater installations across Nepal, professional project photography, modern interiors, successful implementations",
+      "overOnsHero": "Group portrait of EvoStore team in their modern Durbar Mall showroom, diverse Nepali professionals surrounded by premium Apple, Marshall, JBL and Belkin products, confident and welcoming team atmosphere, professional retail environment",
+      "overOnsStory": "Historical progression showing EvoStore's growth from small beginnings to premium showroom in Durbar Mall, modern retail evolution, Nepal tech market development, inspiring business growth story visualization",
+      "contactHero": "Welcoming view of EvoStore showroom entrance in Durbar Mall with clear signage, modern glass storefront, customers entering and browsing, accessible location opposite police station, inviting retail environment in Kathmandu"
+    }
+  },
+  "logoUrl": null,
+  "images": {}
+}
